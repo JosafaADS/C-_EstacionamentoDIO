@@ -1,0 +1,14 @@
+C:\Users\josafa\Documents\C#\estacionamento_projeto\bin\Debug\net9.0\estacionamento_projeto.exe
+C:\Users\josafa\Documents\C#\estacionamento_projeto\bin\Debug\net9.0\estacionamento_projeto.deps.json
+C:\Users\josafa\Documents\C#\estacionamento_projeto\bin\Debug\net9.0\estacionamento_projeto.runtimeconfig.json
+C:\Users\josafa\Documents\C#\estacionamento_projeto\bin\Debug\net9.0\estacionamento_projeto.dll
+C:\Users\josafa\Documents\C#\estacionamento_projeto\bin\Debug\net9.0\estacionamento_projeto.pdb
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\estacionamento_projeto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\estacionamento_projeto.AssemblyInfoInputs.cache
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\estacionamento_projeto.AssemblyInfo.cs
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\estacionamento_projeto.csproj.CoreCompileInputs.cache
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\estacionamento_projeto.dll
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\refint\estacionamento_projeto.dll
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\estacionamento_projeto.pdb
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\estacionamento_projeto.genruntimeconfig.cache
+C:\Users\josafa\Documents\C#\estacionamento_projeto\obj\Debug\net9.0\ref\estacionamento_projeto.dll
